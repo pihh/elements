@@ -1,2 +1,2 @@
 # elements
-Fat free custom web components framework
+Lightweight framework for building custom web components.
